@@ -59,6 +59,7 @@ These playbooks were distilled from real daily operations and rewritten as gener
 ### Short Video
 
 - [shorts-explainer-validated-manifest](skills/shorts-explainer-validated-manifest/SKILL.md) — Produce a 30-45 second explainer Short from a validated episode manifest before rendering.
+- [viral-structure-original-remake](skills/viral-structure-original-remake/SKILL.md) — Learn a viral format's structure and ship a fully original version, without copying the creator's expression.
 
 ### Messaging Channels
 

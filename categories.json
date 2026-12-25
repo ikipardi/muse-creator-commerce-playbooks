@@ -37,7 +37,8 @@
       "multi-platform-content-queue"
     ],
     "Short Video": [
-      "shorts-explainer-validated-manifest"
+      "shorts-explainer-validated-manifest",
+      "viral-structure-original-remake"
     ],
     "Messaging Channels": [
       "whatsapp-channel-content"
@@ -49,5 +50,5 @@
       "screenshot-form-guidance"
     ]
   },
-  "total": 22
+  "total": 23
 }
