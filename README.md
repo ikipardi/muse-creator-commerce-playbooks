@@ -64,6 +64,7 @@ These playbooks were distilled from real daily operations and rewritten as gener
 ### Messaging Channels
 
 - [whatsapp-channel-content](skills/whatsapp-channel-content/SKILL.md) — Run a WhatsApp Channel as a small, measurable content stream instead of a broadcast guess.
+- [telegram-agent-bridge-allowlist](skills/telegram-agent-bridge-allowlist/SKILL.md) — Connect a Telegram bot to your agent with a one-user allowlist and closed read-only commands, not a back door.
 
 ### Builder Social
 

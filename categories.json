@@ -41,7 +41,8 @@
       "viral-structure-original-remake"
     ],
     "Messaging Channels": [
-      "whatsapp-channel-content"
+      "whatsapp-channel-content",
+      "telegram-agent-bridge-allowlist"
     ],
     "Builder Social": [
       "builder-social-lowercase"
@@ -50,5 +51,5 @@
       "screenshot-form-guidance"
     ]
   },
-  "total": 23
+  "total": 24
 }
