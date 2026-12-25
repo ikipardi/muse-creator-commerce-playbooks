@@ -1,22 +1,27 @@
 {
   "categories": {
     "Entertainment Pages": [
-      "drama-news-fanpage-ops"
+      "drama-news-fanpage-ops",
+      "native-language-entertainment-research"
     ],
     "Affiliate Marketing": [
-      "affiliate-first-comment"
+      "affiliate-first-comment",
+      "affiliate-campaign-selection"
     ],
     "Visual Discovery": [
       "pinterest-pin-cadence-anti-spam"
     ],
     "Print on Demand": [
-      "kdp-coloring-book-production"
+      "kdp-coloring-book-production",
+      "playbook-to-skill-book",
+      "google-play-books-self-publishing"
     ],
     "Stock Media": [
       "adobe-stock-evergreen-anti-rejection"
     ],
     "Professional Branding": [
-      "linkedin-inbound-30-day"
+      "linkedin-inbound-30-day",
+      "github-portfolio-for-builders"
     ],
     "Client Websites": [
       "demo-first-client-websites"
@@ -27,7 +32,9 @@
     "Agent Operations": [
       "no-bluff-evidence-gate",
       "agent-health-anti-bloat",
-      "batch-approval-one-sitting"
+      "batch-approval-one-sitting",
+      "clean-room-skill-audit",
+      "multi-platform-content-queue"
     ],
     "Short Video": [
       "shorts-explainer-validated-manifest"
@@ -37,7 +44,10 @@
     ],
     "Builder Social": [
       "builder-social-lowercase"
+    ],
+    "User Support": [
+      "screenshot-form-guidance"
     ]
   },
-  "total": 14
+  "total": 22
 }

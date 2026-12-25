@@ -14,10 +14,12 @@ These playbooks were distilled from real daily operations and rewritten as gener
 ### Entertainment Pages
 
 - [drama-news-fanpage-ops](skills/drama-news-fanpage-ops/SKILL.md) — Run an entertainment news Page with verified drama updates, licensed visuals, and a sustainable posting cadence.
+- [native-language-entertainment-research](skills/native-language-entertainment-research/SKILL.md) — Research foreign entertainment news in the source language and cross-check portals before publishing.
 
 ### Affiliate Marketing
 
 - [affiliate-first-comment](skills/affiliate-first-comment/SKILL.md) — Attach one genuinely related affiliate offer to content without turning the post into an ad wall.
+- [affiliate-campaign-selection](skills/affiliate-campaign-selection/SKILL.md) — Choose affiliate programs you can promote honestly, in your country, with payout you can collect.
 
 ### Visual Discovery
 
@@ -26,6 +28,8 @@ These playbooks were distilled from real daily operations and rewritten as gener
 ### Print on Demand
 
 - [kdp-coloring-book-production](skills/kdp-coloring-book-production/SKILL.md) — Produce a coloring or activity book for print-on-demand with real QA before upload.
+- [playbook-to-skill-book](skills/playbook-to-skill-book/SKILL.md) — Turn your own working playbooks into a readable skill book with practice challenges.
+- [google-play-books-self-publishing](skills/google-play-books-self-publishing/SKILL.md) — Publish an ebook wide through Google Play Books with correct metadata, pricing, and tax.
 
 ### Stock Media
 
@@ -34,6 +38,7 @@ These playbooks were distilled from real daily operations and rewritten as gener
 ### Professional Branding
 
 - [linkedin-inbound-30-day](skills/linkedin-inbound-30-day/SKILL.md) — Run a 30-day inbound LinkedIn presence that attracts work without job-seeking spam.
+- [github-portfolio-for-builders](skills/github-portfolio-for-builders/SKILL.md) — Turn a messy GitHub account into a professional portfolio clients can judge in one minute.
 
 ### Client Websites
 
@@ -48,6 +53,8 @@ These playbooks were distilled from real daily operations and rewritten as gener
 - [no-bluff-evidence-gate](skills/no-bluff-evidence-gate/SKILL.md) — Stop an AI agent (or yourself) from claiming 'done' without mechanical evidence.
 - [agent-health-anti-bloat](skills/agent-health-anti-bloat/SKILL.md) — Keep a long-lived AI agent fast and accurate by auditing memory and skill bloat on a schedule.
 - [batch-approval-one-sitting](skills/batch-approval-one-sitting/SKILL.md) — Design scheduled agent work so the owner approves once, in one sitting, instead of all day.
+- [clean-room-skill-audit](skills/clean-room-skill-audit/SKILL.md) — Audit a found AI-agent skill before adopting it, then rebuild only the safe pattern.
+- [multi-platform-content-queue](skills/multi-platform-content-queue/SKILL.md) — Run scheduled content across platforms as one paced queue with a verified ledger.
 
 ### Short Video
 
@@ -60,6 +67,10 @@ These playbooks were distilled from real daily operations and rewritten as gener
 ### Builder Social
 
 - [builder-social-lowercase](skills/builder-social-lowercase/SKILL.md) — Post as a builder on X and Threads with a recognizable, honest voice that compounds.
+
+### User Support
+
+- [screenshot-form-guidance](skills/screenshot-form-guidance/SKILL.md) — Guide someone through a form or registration flow from their screenshots, one verified screen at a time.
 
 ## How to use
 
